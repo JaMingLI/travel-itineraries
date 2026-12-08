@@ -1,0 +1,799 @@
+{
+  "day": 4,
+  "date": "11/17（二）",
+  "color": "#8bb7ff",
+  "tag": "暫估時刻・待官方確認",
+  "title": "把一整天留給 USJ",
+  "summary": "Universal Studios Japan",
+  "headerMeta": [
+    "06:20 出門",
+    "20:30 回住宿估計",
+    "雙人 ¥38,800"
+  ],
+  "checkpoint": {
+    "label": "需留意",
+    "text": "06:20走往JR新今宮，外回至西九條轉夢咲線，07:30入園前排隊。17:00園內彩道晚餐、19:25生日蛋糕取貨維持；優先案內與USJ實際開園仍待確認。",
+    "badge": "已含 20% 緩衝"
+  },
+  "foodSummary": {
+    "label": "今日餐飲 · 雙人",
+    "yen": "¥17,200",
+    "twd": "約 NT$3,784",
+    "note": "午餐＋晚餐＋點心¥1,200＋指定生日蛋糕（含配件預留¥4,000）"
+  },
+  "budget": {
+    "transport": 1800,
+    "food": 17200,
+    "tickets": 19800,
+    "total": 38800
+  },
+  "agenda": [
+    {
+      "kind": "meal",
+      "start": "05:40",
+      "end": "06:20",
+      "icon": "◌",
+      "kindLabel": "用餐／休息",
+      "duration": "40 分",
+      "title": "起床、飲水與出門準備（需要時補輕食）",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "需要時補飯糰／麵包與飲水，從今天的點心額度支出；午餐與晚餐為兩頓主餐，不另外增加早餐餐廳。"
+        ],
+        "math": "基準 30 分 · 緩衝 10 分"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "06:20",
+      "end": "07:30",
+      "icon": "↗",
+      "kindLabel": "交通・JR",
+      "duration": "70 分",
+      "title": "JR｜新今宮站 → 西九條站轉乘 → 環球城站 → USJ",
+      "transit": [
+        {
+          "mode": "jr",
+          "label": "JR・JR西日本｜大阪環狀線",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=JR%E3%83%BBJR%E8%A5%BF%E6%97%A5%E6%9C%AC+%E5%A4%A7%E9%98%AA%E7%92%B0%E7%8B%80%E7%B7%9A+%E6%96%B0%E4%BB%8A%E5%AE%AE%E7%AB%99",
+              "c": [
+                "新今宮站"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=JR%E3%83%BBJR%E8%A5%BF%E6%97%A5%E6%9C%AC+%E5%A4%A7%E9%98%AA%E7%92%B0%E7%8B%80%E7%B7%9A+%E8%A5%BF%E4%B9%9D%E6%A2%9D%E7%AB%99%EF%BC%88%E8%A5%BF%E4%B9%9D%E6%9D%A1%EF%BC%89",
+              "c": [
+                "西九條站（西九条）"
+              ]
+            }
+          ],
+          "note": "外回・往大正／弁天町／西九條；住宿先步行至JR新今宮站"
+        },
+        {
+          "mode": "jr",
+          "label": "JR・JR西日本｜夢咲線（ゆめ咲線／櫻島線）",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=JR%E3%83%BBJR%E8%A5%BF%E6%97%A5%E6%9C%AC+%E5%A4%A2%E5%92%B2%E7%B7%9A%EF%BC%88%E3%82%86%E3%82%81%E5%92%B2%E7%B7%9A%EF%BC%8F%E6%AB%BB%E5%B3%B6%E7%B7%9A%EF%BC%89+%E8%A5%BF%E4%B9%9D%E6%A2%9D%E7%AB%99%EF%BC%88%E8%A5%BF%E4%B9%9D%E6%9D%A1%EF%BC%89",
+              "c": [
+                "西九條站（西九条）"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=JR%E3%83%BBJR%E8%A5%BF%E6%97%A5%E6%9C%AC+%E5%A4%A2%E5%92%B2%E7%B7%9A%EF%BC%88%E3%82%86%E3%82%81%E5%92%B2%E7%B7%9A%EF%BC%8F%E6%AB%BB%E5%B3%B6%E7%B7%9A%EF%BC%89+%E7%92%B0%E7%90%83%E5%9F%8E%E7%AB%99%EF%BC%88Universal+City%EF%BC%8F%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%EF%BC%89",
+              "c": [
+                "環球城站（Universal City／ユニバーサルシティ）"
+              ]
+            }
+          ],
+          "note": "往櫻島；下車步行至USJ"
+        }
+      ],
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "06:20出門，先步行到JR新今宮站（請找JR閘口）。Google Maps目前由住宿地址起算約1.2公里／17分鐘；另留進站與找月台時間，不能當成住宿到天下茶屋的步行距離。往西九條搭大阪環狀線「外回」，經今宮、蘆原橋、大正、弁天町，於西九條轉JR夢咲線往櫻島，在環球城站下車後步行到USJ隊伍。原先已核對的11/17範例：新今宮06:45→西九條06:55，再07:05→環球城07:11；不是保證銜接，出發前再查班次。門到隊伍基準55分鐘，×1.2後向上取70分鐘，06:20–07:30維持。 ",
+          {
+            "t": "link",
+            "href": "https://www.google.com/maps/dir/?api=1&origin=1+Chome-10-4+Hanazonominami+Nishinari+Osaka&destination=JR%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85&travelmode=walking",
+            "c": [
+              "住宿→JR新今宮步行 ↗"
+            ]
+          }
+        ],
+        "math": "基準 55 分 · 緩衝 15 分"
+      },
+      "extra": [
+        {
+          "type": "details",
+          "summary": [
+            "Google Maps實測比較：為何保留JR主線？"
+          ],
+          "children": [
+            {
+              "type": "paragraph",
+              "content": [
+                "核對日期2026/10/19；查詢11/17 06:00以後出發，以同一住宿門牌到同一「環球城站」比較，不含車站到USJ隊伍。Google方案依等車與出發時刻變動，排名不代表其他路線不能走。"
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                [
+                  "方案"
+                ],
+                [
+                  "門到站"
+                ],
+                [
+                  "步行合計"
+                ],
+                [
+                  "轉乘"
+                ],
+                [
+                  "每人票價估計"
+                ]
+              ],
+              "rows": [
+                [
+                  [
+                    "主線：步行JR新今宮→西九條→環球城"
+                  ],
+                  [
+                    "06:05–06:46／41分"
+                  ],
+                  [
+                    "17分"
+                  ],
+                  [
+                    "1次"
+                  ],
+                  [
+                    "¥200"
+                  ]
+                ],
+                [
+                  [
+                    "備案：花園町→四橋線難波→阪神大阪難波→西九條→JR環球城"
+                  ],
+                  [
+                    "06:12–06:46／34分"
+                  ],
+                  [
+                    "16分"
+                  ],
+                  [
+                    "2次"
+                  ],
+                  [
+                    "¥590"
+                  ]
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                "這兩個範例同為06:46抵站；阪神方案可晚7分鐘出門，但只少走約1分鐘、每人多¥390，雙人多¥780。保留轉乘較少、較省錢的JR主線；想沿用晚餐回程的阪神線時，可採備案，額外車資另計，不把備案費用誤算為主線已包含。"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                "阪神備案實測：住宿步行約7分鐘→花園町06:19→地鐵四橋線難波06:23；步行約6分鐘→阪神大阪難波06:29往尼崎→西九條06:37；出閘轉JR約3分鐘→JR夢咲線06:41往櫻島→環球城06:46。這是當次顯示的班次範例；西九條的3分鐘只是Google估值，實際規劃保留5–10分鐘找閘口，勿為追班奔跑。"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "t": "link",
+                  "href": "https://www.google.com/maps/dir/1-ch%C5%8Dme-10-4+Hanazonominami,+Nishinari+Ward,+Osaka,+556-0015%E6%97%A5%E6%9C%AC/%E7%92%B0%E7%90%83%E5%9F%8E+%E6%97%A5%E6%9C%AC%E3%80%92554-0024+Osaka,+Konohana+Ward,+Shimaya,+6+Chome%E2%88%92%EF%BC%92%E7%95%AA%EF%BC%92%EF%BC%98/@34.6598083,135.4355865,13z/data=!4m19!4m18!1m5!1m1!1s0x6000dd8f44bec47d:0x52a7cb2b7be4ad2c!2m2!1d135.4976434!2d34.6416401!1m5!1m1!1s0x6000e890dcaf65db:0x44b3a88239419885!2m2!1d135.4385577!2d34.6678049!2m3!6e0!7e2!8j1794895200!3e3!5i2?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+                  "c": [
+                    "Google JR比較方案 ↗"
+                  ]
+                },
+                " · ",
+                {
+                  "t": "link",
+                  "href": "https://www.google.com/maps/dir/1-ch%C5%8Dme-10-4+Hanazonominami,+Nishinari+Ward,+Osaka,+556-0015%E6%97%A5%E6%9C%AC/%E7%92%B0%E7%90%83%E5%9F%8E+%E6%97%A5%E6%9C%AC%E3%80%92554-0024+Osaka,+Konohana+Ward,+Shimaya,+6+Chome%E2%88%92%EF%BC%92%E7%95%AA%EF%BC%92%EF%BC%98/@34.6598083,135.4355865,13z/am=t/data=!4m19!4m18!1m5!1m1!1s0x6000dd8f44bec47d:0x52a7cb2b7be4ad2c!2m2!1d135.4976434!2d34.6416401!1m5!1m1!1s0x6000e890dcaf65db:0x44b3a88239419885!2m2!1d135.4385577!2d34.6678049!2m3!6e0!7e2!8j1794895200!3e3!5i4?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+                  "c": [
+                    "Google四橋線＋阪神備案 ↗"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pause",
+      "start": "07:30",
+      "end": "09:00",
+      "icon": "·",
+      "kindLabel": "等候／銜接",
+      "duration": "90 分",
+      "title": "入園前排隊／等候",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "75分鐘基準加20%=90分鐘；園方可能提早開門，不能保證某一入園時間。"
+        ],
+        "math": "基準 75 分 · 增加 15 分 緩衝"
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "09:00",
+      "end": "09:25",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "25 分",
+      "title": "入園、票券／整理券與確認指定時段",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "09:00–09:25為暫估入園與票券確認時段；實際可能提前或延後放行。先核對快速通關及整理券。"
+        ],
+        "math": "基準 20 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "09:25",
+      "end": "11:15",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "110 分",
+      "title": "優先設施第一段",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "09:25–11:15暫排優先設施；含候位、移動及體驗，並非保證可玩完幾項。"
+        ],
+        "math": "基準 90 分 · 增加 20 分 緩衝"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "11:15",
+      "end": "12:15",
+      "icon": "◌",
+      "kindLabel": "用餐／休息",
+      "duration": "60 分",
+      "title": "午餐：園內隨選",
+      "food": true,
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "兩人 ¥4,000，選漢堡／披薩等簡餐；以快速通關指定時段優先。"
+        ],
+        "math": "基準 50 分 · 增加 10 分 緩衝"
+      },
+      "meal": {
+        "type": "午餐・隨選",
+        "price": "雙人預算 ¥4,000 約 NT$880",
+        "priceTwd": "",
+        "note": [
+          "不指定店家；挑當時營業且不用久候的店。"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "12:15",
+      "end": "14:15",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "120 分",
+      "title": "設施與拍照第二段",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "120分鐘，遇長隊時減少設施數。"
+        ],
+        "math": "基準 100 分 · 增加 20 分 緩衝"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "14:15",
+      "end": "15:05",
+      "icon": "◌",
+      "kindLabel": "用餐／休息",
+      "duration": "50 分",
+      "title": "園內點心、飲水與休息",
+      "food": true,
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "兩人點心、早晨輕食與飲料合計¥1,200；若想買奶油啤酒，必須從此額度內替換其他點心，不能再列晚餐。"
+        ],
+        "math": "基準 40 分 · 增加 10 分 緩衝"
+      },
+      "meal": {
+        "type": "點心・咖啡／輕食",
+        "price": "共用額度 ¥1,200",
+        "priceTwd": "約 NT$264",
+        "note": [
+          "今日點心由¥1,700調為¥1,200，轉¥500至生日蛋糕。此額度包含早晨飯糰／麵包，全天只計一次；奶油啤酒仍列晚餐。"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "15:05",
+      "end": "15:50",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "45 分",
+      "title": "園區拍照／選擇性設施",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "本段45分鐘；15:50停止排新設施，往紐約區彩道移動。若快速通關指定時段衝突，須先重排園內安排。"
+        ],
+        "math": "基準 35 分 · 增加 10 分 緩衝"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "15:50",
+      "end": "16:30",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "40 分",
+      "title": "步行｜園內移動 → 紐約區 SAIDO 彩道（2F）",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "從當時所在園區走往紐約區，含人潮、找入口與上樓抓40分鐘。基準30分鐘加緩衝；不離園、不經西九條吃晚餐。"
+        ],
+        "math": "基準 30 分 · 增加 10 分 緩衝"
+      }
+    },
+    {
+      "kind": "pause",
+      "start": "16:30",
+      "end": "17:00",
+      "icon": "·",
+      "kindLabel": "候位／報到",
+      "duration": "30 分",
+      "title": "彩道報到／優先案內與候位",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "建議申請涵蓋16:30抵達的優先案內時間枠，尚未申請或確認名額；依實際受理時段調整。預留30分鐘等候，優先案內不是座位預約，也不保證17:00入座。16:45若店員預估無法18:00前吃完，改附近Louie’s披薩，仍在園內完成晚餐。"
+        ],
+        "math": "優先案內／候位預留；非保證入座時間"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "17:00",
+      "end": "18:00",
+      "icon": "◇",
+      "kindLabel": "用餐",
+      "duration": "60 分",
+      "title": "晚餐：SAIDO 彩道・園內和食御膳",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "園內紐約區全服務和食餐廳；晚餐60分鐘含20%緩衝（基準50分鐘）。兩人晚餐上限¥8,000，18:00前結帳，才能維持19:25蛋糕取貨；點餐前向店員確認出餐時間。"
+        ],
+        "math": "基準 50 分 · 增加 10 分 緩衝"
+      },
+      "meal": {
+        "type": "晚餐・USJ園內 SAIDO 彩道",
+        "price": "雙人上限 ¥8,000 約 NT$1,760",
+        "priceTwd": "",
+        "note": [
+          "Google Maps 4.2／5・261則（2026/10/18查閱）；餐廳在園區內紐約區2F。",
+          {
+            "t": "br"
+          },
+          "主選：豬排御膳¥3,200＋天婦羅御膳¥3,200＋兩杯特調各¥700＝¥7,800。也可牛排丼或海鮮丼¥3,800＋¥3,200御膳，配飲用水合計¥7,000；不用把額度花滿。現行官網含稅價，11/17菜單與價格仍可能調整。"
+        ],
+        "extra": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "t": "link",
+                "href": "https://www.google.com/maps/search/?api=1&query=SAIDO+%E5%BD%A9%E9%81%93+USJ",
+                "c": [
+                  "地圖與Google評論 ↗"
+                ]
+              },
+              " ",
+              {
+                "t": "link",
+                "href": "https://www.usj.co.jp/web/ja/jp/restaurants/saido",
+                "c": [
+                  "官方菜單 ↗"
+                ]
+              },
+              " ",
+              {
+                "t": "link",
+                "href": "https://www.usj.co.jp/web/ja/jp/restaurants/priority-seating",
+                "c": [
+                  "官方優先案內規則 ↗"
+                ]
+              }
+            ],
+            "variant": "timeline-meal-links"
+          },
+          {
+            "type": "details",
+            "summary": [
+              "選店比較與園內備案"
+            ],
+            "children": [
+              {
+                "type": "paragraph",
+                "content": [
+                  "彩道4.2分／261則；Louie’s N.Y. Pizza Parlor 4.1分／947則；三根掃帚4.0分／683則，均於2026/10/18直接查Google Maps。彩道分數未達原酉音4.5分，綜合預算、完整正餐及不用指定園區入場的條件選為主餐。"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  "備案：同在紐約區的Louie’s披薩，瑪格麗特或義式臘腸套餐各¥1,750、四起司套餐¥1,850，均含薯條與軟飲。兩人兩套＋兩份¥550配菜約¥4,600–4,800；依食量追加，仍以¥8,000為上限。16:45判斷是否啟用備案，18:00前離開餐廳。",
+                  {
+                    "t": "link",
+                    "href": "https://www.usj.co.jp/web/ja/jp/restaurants/louies-ny-pizza-parlor",
+                    "c": [
+                      "披薩官方菜單 ↗"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  "優先案內自使用日一個月前11:00開放，11/17依規則已自10/17開放；本次沒有查詢或預訂名額。這是指定時間枠的優先安排，仍可能等候；無名額則提早到店詢問，不能保證當天吃到彩道。11/17餐廳營業時間尚未取得，出發前再查官方。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "move",
+      "start": "18:00",
+      "end": "18:25",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "25 分",
+      "title": "步行｜彩道 → USJ出口 → JR環球城站（Universal City）",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "18:00吃完結帳即往出口；含紐約區至出口、出口人潮與走到JR站，預留25分鐘。途中不再排設施或購物。"
+        ],
+        "math": "基準 20 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "18:25",
+      "end": "19:25",
+      "icon": "↗",
+      "kindLabel": "交通・JR＋私鐵",
+      "duration": "60 分",
+      "title": "JR＋阪神｜環球城站 → 西九條站轉乘 → 大阪難波站 → Alcyon",
+      "transit": [
+        {
+          "mode": "jr",
+          "label": "JR・JR西日本｜夢咲線（ゆめ咲線／櫻島線）",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=JR%E3%83%BBJR%E8%A5%BF%E6%97%A5%E6%9C%AC+%E5%A4%A2%E5%92%B2%E7%B7%9A%EF%BC%88%E3%82%86%E3%82%81%E5%92%B2%E7%B7%9A%EF%BC%8F%E6%AB%BB%E5%B3%B6%E7%B7%9A%EF%BC%89+%E7%92%B0%E7%90%83%E5%9F%8E%E7%AB%99%EF%BC%88Universal+City%EF%BC%8F%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%EF%BC%89",
+              "c": [
+                "環球城站（Universal City／ユニバーサルシティ）"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=JR%E3%83%BBJR%E8%A5%BF%E6%97%A5%E6%9C%AC+%E5%A4%A2%E5%92%B2%E7%B7%9A%EF%BC%88%E3%82%86%E3%82%81%E5%92%B2%E7%B7%9A%EF%BC%8F%E6%AB%BB%E5%B3%B6%E7%B7%9A%EF%BC%89+%E8%A5%BF%E4%B9%9D%E6%A2%9D%E7%AB%99%EF%BC%88%E8%A5%BF%E4%B9%9D%E6%9D%A1%EF%BC%89",
+              "c": [
+                "西九條站（西九条）"
+              ]
+            }
+          ],
+          "note": "往西九條；出JR閘後步行5–10分鐘轉阪神"
+        },
+        {
+          "mode": "private",
+          "label": "私鐵・阪神電鐵｜阪神難波線（阪神なんば線）",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E9%90%B5%E3%83%BB%E9%98%AA%E7%A5%9E%E9%9B%BB%E9%90%B5+%E9%98%AA%E7%A5%9E%E9%9B%A3%E6%B3%A2%E7%B7%9A%EF%BC%88%E9%98%AA%E7%A5%9E%E3%81%AA%E3%82%93%E3%81%B0%E7%B7%9A%EF%BC%89+%E8%A5%BF%E4%B9%9D%E6%A2%9D%E7%AB%99%EF%BC%88%E8%A5%BF%E4%B9%9D%E6%9D%A1%EF%BC%89",
+              "c": [
+                "西九條站（西九条）"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E9%90%B5%E3%83%BB%E9%98%AA%E7%A5%9E%E9%9B%BB%E9%90%B5+%E9%98%AA%E7%A5%9E%E9%9B%A3%E6%B3%A2%E7%B7%9A%EF%BC%88%E9%98%AA%E7%A5%9E%E3%81%AA%E3%82%93%E3%81%B0%E7%B7%9A%EF%BC%89+%E5%A4%A7%E9%98%AA%E9%9B%A3%E6%B3%A2%E7%AB%99",
+              "c": [
+                "大阪難波站"
+              ]
+            }
+          ],
+          "note": "往大阪難波／近鐵奈良；下車步行至Alcyon"
+        }
+      ],
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "維持JR夢咲線→西九條→阪神難波線→大阪難波→Alcyon。11/17已查JR範例Universal City18:33→西九條18:39。JR與阪神須出閘、轉往另一公司的月台再進閘，規劃5–10分鐘，不是JR內同月台轉車。阪神往大阪難波／近鐵奈良方向，候車及步行找蛋糕店仍含在60分鐘。阪神官方平日時刻表已核對有晚間班次；此處未鎖定單一阪神接續班次，依當天顯示調整。 ",
+          {
+            "t": "link",
+            "href": "https://timetable.jr-odekake.net/train-timetable/130901?date=20261117",
+            "c": [
+              "11/17 JR返程 ↗"
+            ]
+          },
+          " ",
+          {
+            "t": "link",
+            "href": "https://www.hanshin.co.jp/search/nishikujo_n1.pdf",
+            "c": [
+              "阪神平日時刻表 ↗"
+            ]
+          }
+        ],
+        "math": "基準 50 分 · 增加 10 分 緩衝"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "19:25",
+      "end": "19:45",
+      "icon": "♡",
+      "kindLabel": "生日安排",
+      "duration": "20 分",
+      "title": "生日蛋糕取貨：Alcyon 法善寺本店",
+      "food": true,
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "店名：サロン・ド・テ アルション 法善寺本店，地址大阪市中央區難波1-6-20。Google Maps查閱日2026/10/18：4.3分、848則評論（店家整體評分，並非指定蛋糕單品評分）。官網平日11:30–20:00、不定休；19:25到店、19:45前完成取貨，留15分鐘關門餘裕。"
+        ],
+        "math": "基準 15 分 · 增加 5 分緩衝"
+      },
+      "meal": {
+        "type": "巧克力生日蛋糕・需事先預約",
+        "price": "含配件預留 ¥4,000",
+        "priceTwd": "約 NT$880",
+        "note": [
+          "候選款：チョコデコレーションケーキ4號，直徑12cm，官網外帶含稅¥3,500；巧克力鮮奶油、可可海綿與草莓夾層。比原16.5cm款小。維持含生日牌、蠟燭、提袋等總預留¥4,000；配件費、11/17取貨及款式供應須確認。官網要求至少3天前預約，建議11/13前聯絡；尚未預訂。"
+        ],
+        "extra": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "t": "link",
+                "href": "https://www.anjou.co.jp/salon/",
+                "c": [
+                  "店家官網 ↗"
+                ]
+              },
+              {
+                "t": "link",
+                "href": "https://www.anjou.co.jp/atelier/deco/",
+                "c": [
+                  "巧克力生日蛋糕 ¥3,500 ↗"
+                ]
+              },
+              {
+                "t": "link",
+                "href": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E3%83%86%20%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%B3%95%E5%96%84%E5%AF%BA%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A21-6-20",
+                "c": [
+                  "Google Maps 評價與導航 ↗"
+                ]
+              },
+              {
+                "t": "link",
+                "href": "tel:+81662124866",
+                "c": [
+                  "電話 +81 6-6212-4866"
+                ]
+              }
+            ],
+            "variant": "timeline-meal-links"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "move",
+      "start": "19:45",
+      "end": "20:30",
+      "icon": "↗",
+      "kindLabel": "交通・地鐵",
+      "duration": "45 分",
+      "title": "地鐵｜取蛋糕後 → 難波站 → 花園町站 → 住宿",
+      "transit": [
+        {
+          "mode": "metro",
+          "label": "地鐵・Osaka Metro｜四橋線",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%90%B5%E3%83%BBOsaka+Metro+%E5%9B%9B%E6%A9%8B%E7%B7%9A+%E9%9B%A3%E6%B3%A2%E7%AB%99%EF%BC%88%E3%81%AA%E3%82%93%E3%81%B0%EF%BC%89",
+              "c": [
+                "難波站（なんば）"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%90%B5%E3%83%BBOsaka+Metro+%E5%9B%9B%E6%A9%8B%E7%B7%9A+%E8%8A%B1%E5%9C%92%E7%94%BA%E7%AB%99",
+              "c": [
+                "花園町站"
+              ]
+            }
+          ],
+          "note": "往住之江公園；由Alcyon步行至四橋線難波站，下車步行回旅店"
+        }
+      ],
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "含步行到地鐵站、候車、乘車及回旅店，基準35分鐘＋緩衝共45分鐘。不是從難波步行回旅店。向店家確認保冷劑與可保冷時間，回房後慶生；刀叉及生日牌文字先確認。"
+        ],
+        "math": "基準 35 分 · 增加 10 分緩衝"
+      }
+    }
+  ],
+  "afterAgenda": [
+    {
+      "type": "details",
+      "summary": [
+        "查看緩衝計算"
+      ],
+      "children": [
+        {
+          "type": "paragraph",
+          "content": [
+            "全日暫按09:00開園；選擇性設施縮短30分鐘，晚餐提前30分鐘但仍保留90分鐘。18:00離園步行25分鐘＋往難波取貨交通60分鐘＋取貨20分鐘＋回住宿45分鐘。移動與可估時停留仍含至少20%緩衝並向上進位；班次、票券與門市取貨均待確認。"
+          ]
+        }
+      ]
+    }
+  ],
+  "hours": {
+    "label": "HOURS & ACCESS",
+    "title": "開放時間與限制",
+    "content": [
+      "USJ 11/17逐日開閉園時刻尚未取得，開園暫按09:00規劃。彩道官網目前可見10/17–10/23為10:30–20:00，不能當成11/17營業時間；須出發前核對晚餐時段。",
+      {
+        "t": "link",
+        "href": "https://www.usj.co.jp/web/ja/jp/restaurants/saido",
+        "c": [
+          "彩道官方 ↗"
+        ]
+      },
+      " ",
+      {
+        "t": "link",
+        "href": "https://www.usj.co.jp/web/ja/jp/restaurants/priority-seating",
+        "c": [
+          "優先案內 ↗"
+        ]
+      },
+      {
+        "t": "br"
+      },
+      "Alcyon平日11:30–20:00、不定休；生日蛋糕至少3天前預約，19:25–19:45取貨，供應與訂單仍待確認。",
+      {
+        "t": "link",
+        "href": "https://www.anjou.co.jp/salon/",
+        "c": [
+          "蛋糕店官方 ↗"
+        ]
+      }
+    ]
+  },
+  "places": {
+    "label": "ON THE MAP",
+    "title": "當日地點",
+    "items": [
+      {
+        "name": "川HOUSE花園町",
+        "url": "https://www.google.com/maps/search/?api=1&query=1%20Chome-10-4%20Hanazonominami%2C%20Nishinari%20Ward%2C%20Osaka"
+      },
+      {
+        "name": "Universal Studios Japan",
+        "url": "https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan"
+      },
+      {
+        "name": "USJ園內 SAIDO 彩道",
+        "url": "https://www.google.com/maps/search/?api=1&query=SAIDO+%E5%BD%A9%E9%81%93+USJ"
+      },
+      {
+        "name": "🎂 Alcyon 法善寺本店（難波）",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E3%83%86%20%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%B3%95%E5%96%84%E5%AF%BA%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A21-6-20"
+      },
+      {
+        "name": "Louie’s披薩（備案）",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AB%E3%82%A4%E3%82%BA+N.Y.+%E3%83%94%E3%82%B6%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC+USJ"
+      },
+      {
+        "name": "JR新今宮駅",
+        "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85"
+      }
+    ],
+    "routes": [
+      {
+        "label": "開啟今日去程 Google Maps（依上方建議路線核對） ↗",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85&destination=Universal+City+Station&travelmode=transit"
+      },
+      {
+        "label": "開啟USJ → 難波蛋糕取貨路線 ↗",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Universal+City+Station+Osaka&destination=%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E3%83%86+%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%B3+%E6%B3%95%E5%96%84%E5%AF%BA%E6%9C%AC%E5%BA%97&waypoints=Nishikujo+Station%7COsaka-Namba+Station&travelmode=transit"
+      }
+    ]
+  },
+  "money": {
+    "label": "BUDGET FOR TWO",
+    "title": "雙人當日預估",
+    "notes": [
+      [
+        "蛋糕4號含稅¥3,500，含配件仍預留¥4,000；點心¥1,200，當日餐飲¥17,200不變。回程改難波取貨，交通仍採規劃估值¥1,800，出發前再核對。"
+      ]
+    ]
+  },
+  "details": {
+    "title": "行程補充與提醒",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          "晚餐安排USJ園內SAIDO彩道。建議17:00–18:00用餐，雙人上限¥8,000；優先案內不是座位預約，尚未申請。16:45若無法確認18:00前吃完，改同區Louie’s披薩。18:00起往出口及JR站，19:25–19:45難波Alcyon取生日蛋糕，約20:30回旅店。生日蛋糕預留¥4,000、當日餐飲¥17,200不變；整趟餐費因Day 7河豚晚餐調整為¥98,000；蛋糕至少3天前預約，尚未代訂。快速通關指定時段與11/17餐廳營業仍須再次核對。"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          "交通核對（2026/10/18）：出門改06:20，07:30排隊及園內用餐、生日蛋糕取貨時間均保留。新今宮往西九條是外回；西九條往Universal City的夢咲線官方列有2／3／4月台，依列車而異，不能承諾每班同月台。轉JR夢咲線不用出閘，轉阪神則須出閘再入閘。已有11/17 JR指定日期資料，其他鐵路例依現行平日班表；臨時停駛、變更仍須乘車前再查。"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "t": "link",
+            "href": "https://eki.jr-odekake.net/premises?id=0610503",
+            "c": [
+              "西九條官方月台圖 ↗"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "guides": []
+}

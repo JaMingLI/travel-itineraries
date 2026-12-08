@@ -1,0 +1,906 @@
+{
+  "day": 3,
+  "date": "11/16（一）",
+  "color": "#d9c98c",
+  "tag": "早出門・長日",
+  "title": "穿著和服，走進京都老街",
+  "summary": "璃光清水本店 → 清水寺 → 老街 → 先還衣 → 一寸法師（售完Maruto）",
+  "headerMeta": [
+    "06:00 出門",
+    "約20:35回住宿",
+    "雙人 ¥15,000＋和服費待確認"
+  ],
+  "checkpoint": {
+    "label": "需留意",
+    "text": "11/16 09:30已預約璃光和服清水本店，女性1人＋男性1人。06:00出門、09:15報到；15:50回店、16:20完成還衣，再16:30一寸法師，售完改Maruto。官方還衣期限17:30。",
+    "badge": "已含 20% 緩衝"
+  },
+  "foodSummary": {
+    "label": "今日餐飲 · 雙人",
+    "yen": "¥10,200",
+    "twd": "約 NT$2,244",
+    "note": "午餐隨選＋特色晚餐＋沿途點心"
+  },
+  "budget": {
+    "transport": 3800,
+    "food": 10200,
+    "tickets": 1000,
+    "total": 15000
+  },
+  "agenda": [
+    {
+      "kind": "meal",
+      "start": "05:15",
+      "end": "05:55",
+      "icon": "◌",
+      "kindLabel": "用餐／休息",
+      "duration": "40 分",
+      "title": "起床、飲水與出門準備（需要時補輕食）",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "需要時補飯糰／麵包與飲水，從今天的點心額度支出；午餐與晚餐為兩頓主餐，不另外增加早餐餐廳。"
+        ],
+        "math": "基準 30 分 · 增加 10 分 緩衝"
+      }
+    },
+    {
+      "kind": "pause",
+      "start": "05:55",
+      "end": "06:00",
+      "icon": "·",
+      "kindLabel": "固定銜接",
+      "duration": "5 分",
+      "title": "出門前最後確認",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "非移動或遊覽估時；依開門、預約或航班銜接，不重加20%。"
+        ],
+        "math": "依開門、預約或航班銜接"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "06:00",
+      "end": "09:15",
+      "icon": "↗",
+      "kindLabel": "交通・地鐵＋私鐵",
+      "duration": "195 分",
+      "title": "地鐵＋阪急｜花園町站 → 西梅田站／大阪梅田站 → 京都河原町站",
+      "transit": [
+        {
+          "mode": "metro",
+          "label": "地鐵・Osaka Metro｜四橋線",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%90%B5%E3%83%BBOsaka+Metro+%E5%9B%9B%E6%A9%8B%E7%B7%9A+%E8%8A%B1%E5%9C%92%E7%94%BA%E7%AB%99",
+              "c": [
+                "花園町站"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%90%B5%E3%83%BBOsaka+Metro+%E5%9B%9B%E6%A9%8B%E7%B7%9A+%E8%A5%BF%E6%A2%85%E7%94%B0%E7%AB%99",
+              "c": [
+                "西梅田站"
+              ]
+            }
+          ],
+          "note": "往西梅田；出閘步行15–20分鐘轉阪急大阪梅田站"
+        },
+        {
+          "mode": "private",
+          "label": "私鐵・阪急電鐵｜京都線",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E9%90%B5%E3%83%BB%E9%98%AA%E6%80%A5%E9%9B%BB%E9%90%B5+%E4%BA%AC%E9%83%BD%E7%B7%9A+%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E7%AB%99",
+              "c": [
+                "大阪梅田站"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E9%90%B5%E3%83%BB%E9%98%AA%E6%80%A5%E9%9B%BB%E9%90%B5+%E4%BA%AC%E9%83%BD%E7%B7%9A+%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA%E7%AB%99",
+              "c": [
+                "京都河原町站"
+              ]
+            }
+          ],
+          "note": "搭京都河原町方向；確認車種及停靠站，下車步行至璃光清水本店"
+        }
+      ],
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "06:00離開住宿，地鐵四橋線花園町→西梅田，步行15–20分鐘轉阪急大阪梅田，搭京都河原町方向。現行平日阪急例06:59→07:52或07:09→08:01，出發前重查臨時班表。璃光官網列京都河原町1B出口步行約20分鐘；含出站、上坡、人潮與找入口仍預留40–45分鐘。全段基準160分鐘×1.2向上取195分鐘，09:15報到、09:30預約。"
+        ],
+        "math": "基準 160 分 · 增加 35 分 緩衝"
+      }
+    },
+    {
+      "kind": "pause",
+      "start": "09:15",
+      "end": "09:30",
+      "icon": "·",
+      "kindLabel": "固定銜接",
+      "duration": "15 分",
+      "title": "09:15到店報到，等待09:30已完成預約",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "依新確認信，11/16 09:30璃光清水本店，女性1人＋男性1人；預訂ID 261116-24393。訂金¥0、到店付款，方案及租借總價仍待確認。"
+        ],
+        "math": "依開門、預約或航班銜接"
+      }
+    },
+    {
+      "kind": "prep",
+      "start": "09:30",
+      "end": "11:00",
+      "icon": "✓",
+      "kindLabel": "準備／手續",
+      "duration": "90 分",
+      "title": "璃光清水本店選衣、著裝與髮型（項目待確認）",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "保留90分鐘選衣與著裝。官網說明通常約1–1.5小時，旺季可能1.5–2小時；若延後出店先縮短11:00周邊短逛，不壓縮歸還時間。髮型與加購是否包含，選方案時向店員確認。"
+        ],
+        "math": "基準 75 分 · 增加 15 分 緩衝"
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "11:00",
+      "end": "11:30",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "30 分",
+      "title": "二年坂周邊和服合照與短逛",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "提早完成著裝後，先在店周邊拍照、適應草履與上坡；不新增跨區景點。11:30開始往附近午餐店，午餐及後續清水寺時段維持。"
+        ],
+        "math": "基準 25 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "11:30",
+      "end": "11:45",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "15 分",
+      "title": "步行｜和服店 → 同區午餐店",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "先吃午餐再爬坡參觀；必須選同區、11:45已營業的店，尚未指定。"
+        ],
+        "math": "基準 10 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "11:45",
+      "end": "13:00",
+      "icon": "◌",
+      "kindLabel": "用餐／休息",
+      "duration": "75 分",
+      "title": "午餐：清水寺周邊隨選",
+      "food": true,
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "蕎麥麵、烏龍麵或飯食；雙人 ¥2,500。避開長隊，不延誤清水寺與還衣。"
+        ],
+        "math": "基準 60 分 · 增加 15 分 緩衝"
+      },
+      "meal": {
+        "type": "午餐・隨選",
+        "price": "雙人預算 ¥2,500 約 NT$550",
+        "priceTwd": "",
+        "note": [
+          "不指定店家；挑當時營業且不用久候的店。"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "kind": "move",
+      "start": "13:00",
+      "end": "13:20",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "20 分",
+      "title": "步行｜午餐區 → 清水寺入口",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "穿草履走上坡，預算20分鐘；用正確的清水坂／茶碗坂入口。"
+        ],
+        "math": "基準 15 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "13:20",
+      "end": "14:35",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "75 分",
+      "title": "清水寺參觀與拍照",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "13:20–14:35，含20%後75分鐘；離18:00閉門仍有餘裕。"
+        ],
+        "math": "基準 60 分 · 增加 15 分 緩衝"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "14:35",
+      "end": "14:50",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "15 分",
+      "title": "步行｜清水寺 → 產寧坂／二寧坂",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "人潮、坡道與拍照停留包含在後面遊覽段。"
+        ],
+        "math": "基準 10 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "visit",
+      "start": "14:50",
+      "end": "15:15",
+      "icon": "◇",
+      "kindLabel": "遊覽／購物",
+      "duration": "25 分",
+      "title": "產寧坂、二寧坂、八坂塔外觀",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "精選同區拍照，不進法觀寺內部；本段縮為45分鐘，把30分鐘留給點心，不延後還衣。"
+        ],
+        "math": "基準 20 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "15:15",
+      "end": "15:40",
+      "icon": "◌",
+      "kindLabel": "點心／休息",
+      "duration": "25 分",
+      "title": "沿途點心：抹茶甜點／糰子",
+      "food": true,
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "在老街挑不需久候的抹茶甜點／糰子分食，16:05後繼續同區散步；16:20開始往一寸法師，16:30到店確認是否還有拉麵。"
+        ],
+        "math": "基準 20 分 · 增加 5 分 緩衝"
+      },
+      "meal": {
+        "type": "點心・咖啡／輕食",
+        "price": "共用額度 ¥1,700",
+        "priceTwd": "約 NT$374",
+        "note": [
+          "含第一天轉入的 ¥200；與早晨飯糰／麵包共用，全天只計一次，可分食甜點。"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "kind": "move",
+      "start": "15:40",
+      "end": "15:50",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "10 分",
+      "title": "步行｜二年坂周邊 → 璃光清水本店",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "點心選二年坂／八坂塔周邊，15:40結束後直接回璃光清水本店，預留10分鐘含人潮與找店。遠處甜點店改附近選項，不再繞路。"
+        ],
+        "math": "基準 8 分 · 增加 2 分 緩衝"
+      }
+    },
+    {
+      "kind": "prep",
+      "start": "15:50",
+      "end": "16:20",
+      "icon": "✓",
+      "kindLabel": "準備／手續",
+      "duration": "30 分",
+      "title": "先還和服、換回便服與取物",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "新店官方17:30前原店歸還；主線提早15:50回店，保留30分鐘換衣、清點配件與取物，16:20完成。晚餐前先還衣，一寸法師或Maruto排隊就不會影響還衣期限。"
+        ],
+        "math": "基準 25 分 · 增加 5 分 緩衝"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "16:20",
+      "end": "16:30",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "10 分",
+      "title": "步行｜璃光清水本店 → 一寸法師",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "Google Maps核對約400公尺、5分鐘，經二年坂；預留10分鐘含出店、人潮與找入口。 ",
+          {
+            "t": "link",
+            "href": "https://www.google.com/maps/dir/?api=1&origin=%E7%92%83%E5%85%89%E5%92%8C%E6%9C%8D+Riko+Kimono+%E6%B8%85%E6%B0%B4%E6%9C%AC%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%A1%9D%E5%B1%8B%E7%94%BA351-16&destination=Japanese+Noodle+%E4%B8%80%E5%AF%B8%E6%B3%95%E5%B8%AB+%E6%B8%85%E6%B0%B44-148-6&travelmode=walking",
+            "c": [
+              "璃光 → 一寸法師步行導航 ↗"
+            ]
+          }
+        ],
+        "math": "基準 8 分 · 增加 2 分 緩衝"
+      }
+    },
+    {
+      "kind": "meal",
+      "start": "16:30",
+      "end": "17:10",
+      "icon": "◌",
+      "kindLabel": "用餐／休息",
+      "duration": "40 分",
+      "title": "晚餐：一寸法師拉麵（售完改 Maruto 備案）",
+      "food": true,
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "16:30主選一寸法師；已先完成還衣。每日限量，現場先問剩餘份數與候位時間；售完或等候過久改Maruto，不重複吃兩頓晚餐。雙人餐費上限¥6,000不變。"
+        ],
+        "math": "基準 30 分 · 增加 10 分 緩衝"
+      },
+      "meal": {
+        "type": "晚餐・Japanese Noodle 一寸法師（售完：Maruto）",
+        "price": "雙人上限 ¥6,000 約 NT$1,320",
+        "priceTwd": "",
+        "note": [
+          "Google Maps 4.7／5・2,807則（使用者2026/10/19截圖）｜清水4-148-6。兩人各一碗，配料與小飯按現場價格選；預計¥2,000–4,000起，完整餐點與飲料仍以雙人¥6,000封頂。一寸法師與Maruto擇一，已先還衣；無剩餘份數或候位過久就切換備案。"
+        ],
+        "extra": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "t": "link",
+                "href": "https://www.google.com/maps/search/?api=1&query=Japanese+Noodle+%E4%B8%80%E5%AF%B8%E6%B3%95%E5%B8%AB+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%B8%85%E6%B0%B44-148-6",
+                "c": [
+                  "地圖與Google評論 ↗"
+                ]
+              },
+              " ",
+              {
+                "t": "link",
+                "href": "https://www.instagram.com/issunbousi_kyoto/",
+                "c": [
+                  "店家官方動態 ↗"
+                ]
+              },
+              " ",
+              {
+                "t": "link",
+                "href": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%87%A6%E3%81%BE%E3%82%8B%E3%81%A8+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%B8%85%E6%B0%B42-226+%E6%A0%84%E5%B1%B1%E5%A0%822%E9%9A%8E",
+                "c": [
+                  "Maruto 地圖與Google評論 ↗"
+                ]
+              }
+            ],
+            "variant": "timeline-meal-links"
+          },
+          {
+            "type": "details",
+            "summary": [
+              "餐廳資訊與售完風險"
+            ],
+            "children": [
+              {
+                "type": "paragraph",
+                "content": [
+                  "店家刊登週一供餐至20:30、最後點餐20:00，但有限量／售完提早結束的說明；營業時間不等於保證還有麵。不接受預約，16:30現場先問剩餘份數及等候時間。",
+                  {
+                    "t": "link",
+                    "href": "https://tabelog.com/kyoto/A2601/A260301/26037206/",
+                    "c": [
+                      "店家刊登資訊 ↗"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "extra": [
+        {
+          "type": "details",
+          "summary": [
+            "一寸法師售完？展開 Maruto 備案（已先還衣）"
+          ],
+          "children": [
+            {
+              "type": "paragraph",
+              "content": [
+                "兩間擇一，共用雙人¥6,000上限。15:50–16:20已先還衣，16:30若一寸法師售完或候位過久，改下列時間軸；不再返回和服店。"
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "16:30–16:45｜一寸法師 → Maruto（栄山堂2樓）"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "16:45–17:30｜Maruto晚餐，含候位機動"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "17:30–18:05｜步行至阪急京都河原町站"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "18:05–20:35｜阪急大阪梅田 → 四橋線花園町 → 住宿"
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                "Maruto：Google Maps4.9／5・2,110則（使用者2026/10/19截圖）；清水2-226、栄山堂2樓。官網11:00–19:00、最後點餐18:30，不定休、不接受訂位。若17:15仍無法入座，改附近已營業簡餐或接受回程順延；兩家都售完則附近隨選，不勉強追店。"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "t": "link",
+                  "href": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%87%A6%E3%81%BE%E3%82%8B%E3%81%A8+%E4%BA%AC%E9%83%BD%E6%B8%85%E6%B0%B42-226+%E6%A0%84%E5%B1%B1%E5%A0%822F",
+                  "c": [
+                    "Maruto 地圖與Google評論 ↗"
+                  ]
+                },
+                " ",
+                {
+                  "t": "link",
+                  "href": "https://mendokoro.feliz-malto.com/",
+                  "c": [
+                    "官網／菜單 ↗"
+                  ]
+                },
+                " ",
+                {
+                  "t": "link",
+                  "href": "https://www.google.com/maps/dir/?api=1&origin=Japanese+Noodle+%E4%B8%80%E5%AF%B8%E6%B3%95%E5%B8%AB+%E6%B8%85%E6%B0%B44-148-6&destination=%E9%BA%BA%E5%87%A6%E3%81%BE%E3%82%8B%E3%81%A8+%E6%B8%85%E6%B0%B42-226&travelmode=walking",
+                  "c": [
+                    "一寸法師 → Maruto 步行導航 ↗"
+                  ]
+                }
+              ],
+              "variant": "timeline-meal-links"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pause",
+      "start": "17:10",
+      "end": "17:20",
+      "icon": "·",
+      "kindLabel": "固定銜接",
+      "duration": "10 分",
+      "title": "餐後休息與回程準備",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "確認所有和服已歸還、隨身與購物品都在；已換回便服，休息10分鐘再返程。"
+        ],
+        "math": "固定銜接／緩衝，不另加計"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "17:20",
+      "end": "18:05",
+      "icon": "↗",
+      "kindLabel": "交通・步行",
+      "duration": "45 分",
+      "title": "步行｜一寸法師 → 阪急京都河原町站",
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "從一寸法師沿松原通方向步行至京都河原町，包含人潮、進站與找月台預留45分鐘。和服已歸還，不再折返璃光。"
+        ],
+        "math": "基準 35 分 · 增加 10 分 緩衝"
+      }
+    },
+    {
+      "kind": "move",
+      "start": "18:05",
+      "end": "20:35",
+      "icon": "↗",
+      "kindLabel": "交通・地鐵＋私鐵",
+      "duration": "150 分",
+      "title": "阪急＋地鐵｜京都河原町站 → 大阪梅田站／西梅田站 → 花園町站",
+      "transit": [
+        {
+          "mode": "private",
+          "label": "私鐵・阪急電鐵｜京都線",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E9%90%B5%E3%83%BB%E9%98%AA%E6%80%A5%E9%9B%BB%E9%90%B5+%E4%BA%AC%E9%83%BD%E7%B7%9A+%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA%E7%AB%99",
+              "c": [
+                "京都河原町站"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E9%90%B5%E3%83%BB%E9%98%AA%E6%80%A5%E9%9B%BB%E9%90%B5+%E4%BA%AC%E9%83%BD%E7%B7%9A+%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E7%AB%99",
+              "c": [
+                "大阪梅田站"
+              ]
+            }
+          ],
+          "note": "往大阪梅田；出閘步行15–20分鐘至地鐵西梅田站"
+        },
+        {
+          "mode": "metro",
+          "label": "地鐵・Osaka Metro｜四橋線",
+          "stations": [
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%90%B5%E3%83%BBOsaka+Metro+%E5%9B%9B%E6%A9%8B%E7%B7%9A+%E8%A5%BF%E6%A2%85%E7%94%B0%E7%AB%99",
+              "c": [
+                "西梅田站"
+              ]
+            },
+            " → ",
+            {
+              "t": "link",
+              "href": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%90%B5%E3%83%BBOsaka+Metro+%E5%9B%9B%E6%A9%8B%E7%B7%9A+%E8%8A%B1%E5%9C%92%E7%94%BA%E7%AB%99",
+              "c": [
+                "花園町站"
+              ]
+            }
+          ],
+          "note": "往住之江公園；下車步行回旅店"
+        }
+      ],
+      "notes": {
+        "summary": "補充說明",
+        "content": [
+          "18:05進入回程，約20:35回住宿；保留原門到門150分鐘含阪急候車、京都河原町→大阪梅田、步行15–20分鐘轉西梅田四橋線→花園町及回住宿。Maruto備案也以18:05回程為目標；候位延誤則順延。班次前一晚重查，不預設直通或保證有座。"
+        ],
+        "math": "基準 110 分 · 增加 40 分 緩衝"
+      }
+    }
+  ],
+  "afterAgenda": [
+    {
+      "type": "details",
+      "summary": [
+        "查看緩衝計算"
+      ],
+      "children": [
+        {
+          "type": "paragraph",
+          "content": [
+            "主線可估時段基準合計727分鐘，含緩衝排入930分鐘（增加27.9%）。早上門到門160分鐘×1.2向上取195分鐘；固定報到與預約銜接另列。備案各段同樣保留至少20%，候位仍不保證上限。"
+          ]
+        }
+      ]
+    }
+  ],
+  "hours": {
+    "label": "HOURS & ACCESS",
+    "title": "開放時間與限制",
+    "content": [
+      "璃光清水本店09:30預約，官方最晚17:30原店歸還；15:50回店、16:20完成。Google截圖顯示08:30開門，當日開閉店仍以店家為準。清水寺11月一般06:00–18:00；夜間特別參拜另售票，不列本行程。一寸法師可能售完提早結束；Maruto官網11:00–19:00、L.O.18:30。 ",
+      {
+        "t": "link",
+        "href": "https://rikokimono.com/faq-2/",
+        "c": [
+          "璃光歸還規則 ↗"
+        ]
+      }
+    ]
+  },
+  "places": {
+    "label": "ON THE MAP",
+    "title": "當日地點",
+    "items": [
+      {
+        "name": "川HOUSE花園町",
+        "url": "https://www.google.com/maps/search/?api=1&query=1%20Chome-10-4%20Hanazonominami%2C%20Nishinari%20Ward%2C%20Osaka"
+      },
+      {
+        "name": "西梅田",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%A2%85%E7%94%B0%E9%A7%85"
+      },
+      {
+        "name": "京都河原町站",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kyoto-kawaramachi%20Station"
+      },
+      {
+        "name": "璃光和服 清水本店",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%92%83%E5%85%89%E5%92%8C%E6%9C%8D+Riko+Kimono+%E6%B8%85%E6%B0%B4%E6%9C%AC%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%A1%9D%E5%B1%8B%E7%94%BA351-16"
+      },
+      {
+        "name": "清水寺",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera%20Kyoto"
+      },
+      {
+        "name": "二寧坂・產寧坂",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ninenzaka%20Kyoto"
+      },
+      {
+        "name": "八坂塔",
+        "url": "https://www.google.com/maps/search/?api=1&query=Yasaka%20Pagoda%20Kyoto"
+      },
+      {
+        "name": "Japanese Noodle 一寸法師",
+        "url": "https://www.google.com/maps/search/?api=1&query=Japanese+Noodle+%E4%B8%80%E5%AF%B8%E6%B3%95%E5%B8%AB+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%B8%85%E6%B0%B44-148-6"
+      },
+      {
+        "name": "阪急大阪梅田駅",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85"
+      },
+      {
+        "name": "麺処まると／Noodle shop Maruto（售完備案）",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%87%A6%E3%81%BE%E3%82%8B%E3%81%A8+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%B8%85%E6%B0%B42-226+%E6%A0%84%E5%B1%B1%E5%A0%822%E9%9A%8E"
+      }
+    ],
+    "routes": [
+      {
+        "label": "開啟今日去程 Google Maps（依上方建議路線核對） ↗",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=%E8%8A%B1%E5%9C%92%E7%94%BA%E9%A7%85&destination=%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA%E9%A7%85&travelmode=transit"
+      }
+    ]
+  },
+  "money": {
+    "label": "BUDGET FOR TWO",
+    "title": "交通／餐飲／門票小計",
+    "notes": [
+      [
+        "餐費含兩頓主餐、沿途點心與一般飲料；台幣統一按規劃匯率0.22。交通及門票為原規劃估值，依新增動線出發前再核對。"
+      ],
+      [
+        "璃光租借費待確認；當日已知交通／餐飲／門票小計¥15,000，另加現場選定和服方案。"
+      ]
+    ]
+  },
+  "details": {
+    "title": "行程補充與提醒",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          "和服改為璃光清水本店，09:30預約、09:15報到。先15:50–16:20還衣，再16:30一寸法師；售完改Maruto。二年坂短逛與點心稍提前，餐費不變。主線與備案約20:35回住宿，遇候位可順延。"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          "京都河原町往璃光依官網步行約20分鐘，含人潮預留40–45分鐘；06:00出門維持。本行程先還衣再吃晚餐，保留17:30期限前的餘裕。",
+          {
+            "t": "link",
+            "href": "https://rikokimono.com/access/",
+            "c": [
+              "璃光官方交通 ↗"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "guides": [
+    {
+      "id": "kyoto",
+      "title": "京都和服方案",
+      "blocks": [
+        {
+          "type": "box",
+          "variant": "grid-2",
+          "children": [
+            {
+              "type": "heading",
+              "level": 3,
+              "content": [
+                "已預約：璃光和服 清水本店 · 11/16 09:30"
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "預訂ID：",
+                      {
+                        "t": "strong",
+                        "c": [
+                          "261116-24393"
+                        ]
+                      },
+                      "。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "女性1人＋男性1人；現場付款，訂金¥0。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "此為預約時段；和服方案、髮型與加購費用待確認。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "t": "strong",
+                        "c": [
+                          "租借總價待確認，訂金¥0不代表免費。"
+                        ]
+                      },
+                      "方案與加購項目以現場選擇為準。"
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                "Google Maps 5.0／5・1,708則（使用者2026/10/20截圖）。新店預約已收到；舊岡本預約是否已取消仍須自行確認。"
+              ],
+              "variant": "muted"
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "content": [
+                "報到與歸還"
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "地址：京都市東山區桝屋町351-16，二年坂、星巴克對面。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "電話：080-6172-6942。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "09:15報到、09:30預約；選衣、著裝與髮型保留90分鐘，旺季若延誤，先縮短11:00周邊拍照。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "t": "strong",
+                        "c": [
+                          "官方最晚17:30原店歸還"
+                        ]
+                      },
+                      "；本行程15:50回店、16:20完成，再16:30吃拉麵。"
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      "取消規則：確認信文字不明確，最晚取消日期、時間及費用請向店家複核。"
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "t": "link",
+                  "href": "https://rikokimono.com/access/",
+                  "c": [
+                    "官方門市 ↗"
+                  ]
+                },
+                " · ",
+                {
+                  "t": "link",
+                  "href": "https://rikokimono.com/faq-2/",
+                  "c": [
+                    "歸還與付款規則 ↗"
+                  ]
+                },
+                " · ",
+                {
+                  "t": "link",
+                  "href": "https://www.google.com/maps/search/?api=1&query=%E7%92%83%E5%85%89%E5%92%8C%E6%9C%8D+Riko+Kimono+%E6%B8%85%E6%B0%B4%E6%9C%AC%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%A1%9D%E5%B1%8B%E7%94%BA351-16",
+                  "c": [
+                    "地圖與Google評論 ↗"
+                  ]
+                }
+              ],
+              "variant": "note"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
